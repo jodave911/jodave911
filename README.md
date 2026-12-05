@@ -1,127 +1,67 @@
-# <div align="center">Hi there!</div>
-
-<div align="center">
-  <img src="https://i.giphy.com/media/v1.Y2lkPTc5MGI3NjExZTR0M2c0Y29uNmRsZWxpOHU2dnVpM2pub3g5NnRqNHoxcnM1dXdvOCZlcD12MV9pbnRlcm5hbF9naWZfYnlfaWQmY3Q9Zw/6ZtPDJr6mto5sCydfw/giphy.gif" width='650'/>
-</div>
-
-<div align="center">
-  
-[![Gmail](https://img.shields.io/badge/Gmail-8A2BE2?style=flat&logo=Gmail&logoColor=white)](mailto:joshuadavidzoe.work@gmail.com)
-[![LinkedIn Badge](https://img.shields.io/badge/-LinkedIn-0077B5?style=flat&logo=Linkedin&logoColor=white&link=https://www.linkedin.com/in/joshua-david-4b658821b/)](https://www.linkedin.com/in/joshua-david-4b658821b/)
-[![Github Badge](https://img.shields.io/badge/-Github-242A2D?style=flat&logo=Github&logoColor=white&link=https://github.com/jodave911/)](https://github.com/jodave911/)
-[![Instagram](https://img.shields.io/badge/-Instagram-D42F8A?style=flat&logo=instagram&logoColor=white&link=https://www.instagram.com/_jo_dave_/)](https://www.instagram.com/_jo_dave_/)
-![](https://komarev.com/ghpvc/?username=jodave911)
-  
-</div>
-
-## <div align="center">🎓 About Me</div>
-
-<div align="center"> AI & ML Enthusiast | Creative Media | Storyteller Beind the Lens | I use Arch, btw </div>
-
-
-
-## <div align="center">💻 Technical Skills</div>
-
-<div align="left">
-
-```python
-skills = {
-    'Programming Languages': ['Python', 'Java', 'C', 'MySQL', 'HTML', 'CSS'],
-    'AI/ML Tools': ['TensorFlow', 'PyTorch', 'Streamlit'],
-    'Creative Software': ['Adobe Photoshop', 'Adobe Premiere Pro', 'DaVinci Resolve', 'Blender'],
-    'Other Tools': ['ProPresenter', 'OBS Studio']
-}
-```
-</div>
-
-
-
-## <div align="center">🔭 Current Focus</div>
-<div align="center">
-Developing a website/software,
-Exploring deep learning and computer vision applications,
-Developing AI-powered healthcare solutions,
-Creating engaging multimedia content
-</div>
-
-## <div align="center">🚀 Projects</div>
-
-<div align="center">
-
-[Sentiment Analysis on Electronics Reviews with Visualization](https://github.com/jodave911/Sentiment-Analysis-using-Amazon-Electronic-Reviews) <br>
-[Diabetic Retinopathy Diagnostics](https://github.com/jodave911/Diabetic-Retinopathy-Diagnostics)
-
-</div>
-
-## <div align="center">🛠️ Coding </div>
-
-<div align="center">
-
-![](https://img.shields.io/badge/HTML-239120?style=for-the-badge&logo=html5&logoColor=white)
-![](https://img.shields.io/badge/PHP-777BB4?style=for-the-badge&logo=php&logoColor=white)
-![](https://img.shields.io/badge/CSS-239120?&style=for-the-badge&logo=css3&logoColor=white)
-![](https://img.shields.io/badge/Markdown-000000?style=for-the-badge&logo=markdown&logoColor=white)
-![](https://img.shields.io/badge/Java-ED8B00?style=for-the-badge&logo=openjdk&logoColor=white)
-![](https://img.shields.io/badge/C-00599C?style=for-the-badge&logo=c&logoColor=white)
-![](https://img.shields.io/badge/MySQL-00000F?style=for-the-badge&logo=mysql&logoColor=white)
-![](https://img.shields.io/badge/Python-3776AB?style=for-the-badge&logo=python&logoColor=white)
-</div>
-
-## <div align="center">📦 Libraries </div>
-
-<div align="center">
-
-![](https://img.shields.io/badge/TensorFlow-FF6F00?style=for-the-badge&logo=tensorflow&logoColor=white)
-![](https://img.shields.io/badge/PyTorch-EE4C2C?style=for-the-badge&logo=pytorch&logoColor=white)
-</div>
-
-## <div align='center'>🖱️ Tools </div>
-
-<div align='center'>
-
-![](https://img.shields.io/badge/blender-%23F5792A.svg?style=for-the-badge&logo=blender&logoColor=white)
-![](https://img.shields.io/badge/Adobe%20Lightroom-31A8FF?style=for-the-badge&logo=Adobe%20Lightroom&logoColor=white)
-![](https://img.shields.io/badge/Adobe-Photoshop-31A8FF?style=for-the-badge&logo=Adobe-Photoshop&logoColor=white)
-![](https://img.shields.io/badge/Adobe-Premiere%20Pro-9999FF?style=for-the-badge&logo=Adobe-Premiere%20Pro&logoColor=white)
-![](https://img.shields.io/badge/Colab-F9AB00?style=for-the-badge&logo=googlecolab&color=525252)
-![](https://img.shields.io/badge/Visual_Studio_Code-0078D4?style=for-the-badge&logo=visual%20studio%20code&logoColor=white)
-![](https://img.shields.io/badge/NeoVim-%2357A143.svg?&style=for-the-badge&logo=neovim&logoColor=white)
-</div>
-
-## <div align="center">🧑‍💻️ My System </div>
-
-<div align="center">
-
-![](https://img.shields.io/badge/Intel-Core_i7_8th-0071C5?style=for-the-badge&logo=intel&logoColor=white)
-![](https://img.shields.io/badge/Windows-LENOVO_ThinkPad_t480-0078D6?style=for-the-badge&logo=windows&logoColor=white)
-</div>
-
-
-## <div align="center">📊 GitHub Stats</div>
-
-<div align="center">
-    
-![jodave911's Streak](https://github-readme-streak-stats.herokuapp.com/?user=jodave911&theme=default&hide_border=true)  
-![jodave911's Top Languages](https://github-readme-stats.vercel.app/api/top-langs/?username=jodave911&theme=default&show_icons=true&hide_border=true&layout=compact)
-
-</div>
-
-
- 
-
-## <div align="center">📫 How to Reach Me</div>
-<div align="center"> 
-
-Feel free to connect with me on:
-##### Email: [joshuadavidzoe.work@gmail.com](mailto:joshuadavidzoe.work@gmail.com) LinkedIn: [Joshua David](https://www.linkedin.com/in/joshua-david-4b658821b/)  GitHub: [jodave911](https://github.com/jodave911) Instagram: [Instagram](https://www.instagram.com/_jo_dave_/) 
-
-<p> 
-Thank you for visiting my GitHub profile! Feel free to explore my repositories and reach out if you have any questions or collaboration ideas.
+<p align="center">
+  <img src="./assets/hero-masthead.svg" alt="jodave911 — Building agentic systems, self-hosted AI & quiet tools." width="100%" />
 </p>
-</div> 
 
-<div align="center"> 
+<p align="center">
+  <a href="#currently-on-the-desk">Field Notes</a> &nbsp;&middot;&nbsp;
+  <a href="#tools-on-the-workbench">Workbench</a> &nbsp;&middot;&nbsp;
+  <a href="#selected-builds--field-log">Selected Builds</a> &nbsp;&middot;&nbsp;
+  <a href="https://github.com/jodave911?tab=repositories">Repositories</a> &nbsp;&middot;&nbsp;
+  <a href="#say-hello">Say Hello</a>
+</p>
 
-<img src="https://komarev.com/ghpvc/?username=jodave911&style=flat-square&color=blue" alt="Profile Views"/> 
- 
-</div>
+---
+
+Hi, I'm **Joshua David** (`@jodave911`), a Gen AI engineer at **Acsia Technologies** in Thiruvananthapuram. I build multi-agent systems and hybrid RAG pipelines, and I like the whole loop: LangGraph backends, sandboxes, and front ends that feel calm to use. Outside work I run my own agents on hardware I own, because I believe in local-first, sovereign AI. Storyteller behind the lens. I use Arch, btw.
+
+### Currently on the Desk
+
+<p align="center">
+  <img src="./assets/field-notes.svg" alt="Currently on the Desk — Keralavatar, Enterprise Agent Platform, Glance, Hermes Homelab" width="100%" />
+</p>
+
+> **Try Keralavatar:** [live demo](https://jodave911.github.io/keralavatar/) &nbsp;·&nbsp; `npx skills add jodave911/keralavatar` to give your coding agent the storybook avatar skills.
+
+### Tools on the Workbench
+
+<p align="center">
+  <img src="./assets/workbench-colophon.svg" alt="Tools on the Workbench — LangGraph, LangChain, Hybrid RAG, FastAPI, Next.js, PyTorch, Docker, KIND, Figma" width="100%" />
+</p>
+
+### Selected Builds & Field Log
+
+| Project | Focus | Stack |
+| :--- | :--- | :--- |
+| **[Keralavatar](https://github.com/jodave911/keralavatar)** | Any string becomes the same hand-inked Kerala storybook SVG avatar, every time. 34 animated characters, a CLI and agent skills. | `JavaScript · SVG · CSS · zero deps` |
+| **[Glance](https://github.com/jodave911/glance)** | Secure web UI for Samba NAS servers: resumable uploads, share management, audit logging and an encrypted credential vault. | `Next.js 15 · TypeScript · Tailwind · SSH` |
+| **Enterprise Agent Platform** · *Acsia* | Secure multi-agent platform with a hybrid RAG pipeline for natural-language querying and RBAC-governed tool calling. | `LangGraph · FastAPI · pgvector` |
+| **AI Hiring Copilot** · *Acsia* | Memory-enabled RAG screening chatbot, plus a KIND-based code sandbox for live, proctored technical rounds with line-by-line review. | `LangGraph · RAG · Kubernetes (KIND)` |
+| **ML-Driven WAF** · *Acsia* | Anomaly detection module for Coraza WAF, with an agentic LLM workflow that keeps the Core Rule Set up to date. | `Python · ML · LLM agents` |
+| **[Deepfake Detection with Mish](https://github.com/jodave911/deepfake-mish)** | ResNet50 on a 70K-image dataset. Mish was 4% more accurate than ReLU. 🏆 *Best Paper, NCAISF'25.* | `Python · CNN · ResNet50` |
+| **[Drowsiness Face Extractor](https://github.com/jodave911/Drowsiness-Detection-Face-Extractor)** | Builds labelled drowsiness datasets from video using eye and mouth aspect ratios and head pose. It fed a 10K-image, 100+ person dataset. | `Python · MediaPipe · OpenCV` |
+
+<details>
+<summary><b>Field log</b>: where I've been</summary>
+<br>
+
+- **AI Engineer**, Acsia Technologies · *Mar 2026 – now*
+- **AI Intern**, Acsia Technologies · *Jul 2025 – Feb 2026*: driver-drowsiness dataset, YOLO / RT-DETR evaluation
+- **Web Developer**, Freelance · *Oct 2024 – Jun 2025*: React, Tailwind, GSAP, Framer Motion, Figma portfolios
+- **B.Tech, AI & ML**, Sree Buddha College of Engineering · *2019 – 2025*
+- **Certificates:** Ubuntu Linux Professional (Canonical) · Google Cloud Computing Foundations (NPTEL, IIT Kharagpur) · Python for Data Science (NPTEL, IIT Madras)
+
+</details>
+
+**Off the clock:** cinematography and graphic design, acoustic guitar, cycling, coaxing old ThinkPads into Linux servers, and volunteering on content at WICC.
+
+### Say Hello
+
+<p align="center">
+  <a href="https://www.linkedin.com/in/joshua-david-zoe/">LinkedIn</a> &nbsp;&middot;&nbsp;
+  <a href="mailto:joshuadavidzoe.work@gmail.com">Email</a> &nbsp;&middot;&nbsp;
+  <a href="https://www.instagram.com/_jo_dave_/">Instagram</a>
+</p>
+
+<p align="center">
+  <img src="./assets/footer-lamp.svg" alt="Shipped from a quiet desk in Kerala. — github.com/jodave911" width="100%" />
+</p>
