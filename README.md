@@ -23,7 +23,7 @@ I'm a Gen AI engineer at **Acsia Technologies** in Thiruvananthapuram, Kerala. I
 </tr>
 </table>
 
-They're all from **[Keralavatar](https://github.com/jodave911/keralavatar)**, my open source avatar library. Give it any name and it draws the same Kerala character every time. [Find out who you are](https://jodave911.github.io/keralavatar/), or run:
+They're all from **[Keralavatar](https://github.com/jodave911/keralavatar)**, my open source avatar library. Give it any name and it draws the same Kerala character every time. **[Which one are you?](https://jodave911.github.io/keralavatar/who/)** Type your username and find out, or run:
 
 ```bash
 npx keralavatar "your-username" > me.svg
