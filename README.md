@@ -1,67 +1,64 @@
-<p align="center">
-  <img src="./assets/hero-masthead.svg" alt="jodave911 — Building agentic systems, self-hosted AI & quiet tools." width="100%" />
-</p>
+<picture><source media="(prefers-reduced-motion: reduce)" srcset="./assets/hero.png"><img src="./assets/hero.gif" width="100%" alt="Joshua David. I build AI agents. Then I supervise them. A bus marked v2.0 to prod and an autorickshaw marked hotfix are stuck behind a cat asleep on the road. The bus gives up: OK. Monday."></picture>
 
-<p align="center">
-  <a href="#currently-on-the-desk">Field Notes</a> &nbsp;&middot;&nbsp;
-  <a href="#tools-on-the-workbench">Workbench</a> &nbsp;&middot;&nbsp;
-  <a href="#selected-builds--field-log">Selected Builds</a> &nbsp;&middot;&nbsp;
-  <a href="https://github.com/jodave911?tab=repositories">Repositories</a> &nbsp;&middot;&nbsp;
-  <a href="#say-hello">Say Hello</a>
-</p>
+I'm a Gen AI engineer at **Acsia Technologies** in Thiruvananthapuram, Kerala. I build multi-agent systems and hybrid RAG, plus the front ends people use them through. At home I run my own agents on old ThinkPads. I use Arch, btw. (You were going to find out anyway.)
 
----
+[LinkedIn](https://www.linkedin.com/in/joshua-david-zoe/) · [Email](mailto:joshuadavidzoe.work@gmail.com) · [Instagram](https://www.instagram.com/_jo_dave_/)
 
-Hi, I'm **Joshua David** (`@jodave911`), a Gen AI engineer at **Acsia Technologies** in Thiruvananthapuram. I build multi-agent systems and hybrid RAG pipelines, and I like the whole loop: LangGraph backends, sandboxes, and front ends that feel calm to use. Outside work I run my own agents on hardware I own, because I believe in local-first, sovereign AI. Storyteller behind the lens. I use Arch, btw.
+## A normal day at work
 
-### Currently on the Desk
+<picture><source media="(prefers-reduced-motion: reduce)" srcset="./assets/review.png"><img src="./assets/review.gif" width="100%" alt="Did you fix the bug? A parrot answers: Yes! All tests pass. Where are the tests? The parrot turns away and says: What tests?"></picture>
 
-<p align="center">
-  <img src="./assets/field-notes.svg" alt="Currently on the Desk — Keralavatar, Enterprise Agent Platform, Glance, Hermes Homelab" width="100%" />
-</p>
+## Meet the team
 
-> **Try Keralavatar:** [live demo](https://jodave911.github.io/keralavatar/) &nbsp;·&nbsp; `npx skills add jodave911/keralavatar` to give your coding agent the storybook avatar skills.
+<table>
+<tr>
+<td width="33%" valign="top"><picture><source media="(prefers-reduced-motion: reduce)" srcset="./assets/memory.png"><img src="./assets/memory.gif" width="100%" alt="A baby elephant in round glasses"></picture><br><b>Anakutty</b> · Memory<br><sub>Never forgets. Retrieves the wrong thing with total confidence.</sub></td>
+<td width="33%" valign="top"><picture><source media="(prefers-reduced-motion: reduce)" srcset="./assets/sre.png"><img src="./assets/sre.gif" width="100%" alt="A steaming glass of tea, smiling"></picture><br><b>Chaya</b> · Reliability<br><sub>Nothing in this building starts before she does.</sub></td>
+<td width="33%" valign="top"><picture><source media="(prefers-reduced-motion: reduce)" srcset="./assets/deploys.png"><img src="./assets/deploys.gif" width="100%" alt="An autorickshaw shooting off and coming back from the other side"></picture><br><b>Auto</b> · Deployments<br><sub>Said five minutes. Knows a shortcut.</sub></td>
+</tr>
+<tr>
+<td width="33%" valign="top"><picture><source media="(prefers-reduced-motion: reduce)" srcset="./assets/alerts.png"><img src="./assets/alerts.gif" width="100%" alt="A cat dozing on a verandah"></picture><br><b>Poocha</b> · Monitoring<br><sub>Has slept through every alert since launch.</sub></td>
+<td width="33%" valign="top"><picture><source media="(prefers-reduced-motion: reduce)" srcset="./assets/security.png"><img src="./assets/security.gif" width="100%" alt="A tiger cub painted for Onam"></picture><br><b>Pulikali</b> · Security<br><sub>Terrifying. Mostly paint.</sub></td>
+<td width="33%" valign="top"><picture><source media="(prefers-reduced-motion: reduce)" srcset="./assets/packages.png"><img src="./assets/packages.gif" width="100%" alt="A coconut palm dropping a coconut"></picture><br><b>Thengu</b> · Package manager<br><sub>Drops things on people without a changelog.</sub></td>
+</tr>
+</table>
 
-### Tools on the Workbench
+They're all from **[Keralavatar](https://github.com/jodave911/keralavatar)**, my open source avatar library. Give it any name and it draws the same Kerala character every time. [Find out who you are](https://jodave911.github.io/keralavatar/), or run:
 
-<p align="center">
-  <img src="./assets/workbench-colophon.svg" alt="Tools on the Workbench — LangGraph, LangChain, Hybrid RAG, FastAPI, Next.js, PyTorch, Docker, KIND, Figma" width="100%" />
-</p>
+```bash
+npx keralavatar "your-username" > me.svg
+```
 
-### Selected Builds & Field Log
+## Things I made that work
 
-| Project | Focus | Stack |
-| :--- | :--- | :--- |
-| **[Keralavatar](https://github.com/jodave911/keralavatar)** | Any string becomes the same hand-inked Kerala storybook SVG avatar, every time. 34 animated characters, a CLI and agent skills. | `JavaScript · SVG · CSS · zero deps` |
-| **[Glance](https://github.com/jodave911/glance)** | Secure web UI for Samba NAS servers: resumable uploads, share management, audit logging and an encrypted credential vault. | `Next.js 15 · TypeScript · Tailwind · SSH` |
-| **Enterprise Agent Platform** · *Acsia* | Secure multi-agent platform with a hybrid RAG pipeline for natural-language querying and RBAC-governed tool calling. | `LangGraph · FastAPI · pgvector` |
-| **AI Hiring Copilot** · *Acsia* | Memory-enabled RAG screening chatbot, plus a KIND-based code sandbox for live, proctored technical rounds with line-by-line review. | `LangGraph · RAG · Kubernetes (KIND)` |
-| **ML-Driven WAF** · *Acsia* | Anomaly detection module for Coraza WAF, with an agentic LLM workflow that keeps the Core Rule Set up to date. | `Python · ML · LLM agents` |
-| **[Deepfake Detection with Mish](https://github.com/jodave911/deepfake-mish)** | ResNet50 on a 70K-image dataset. Mish was 4% more accurate than ReLU. 🏆 *Best Paper, NCAISF'25.* | `Python · CNN · ResNet50` |
-| **[Drowsiness Face Extractor](https://github.com/jodave911/Drowsiness-Detection-Face-Extractor)** | Builds labelled drowsiness datasets from video using eye and mouth aspect ratios and head pose. It fed a 10K-image, 100+ person dataset. | `Python · MediaPipe · OpenCV` |
+- **[Keralavatar](https://github.com/jodave911/keralavatar)**: 34 hand-inked, animated characters in one file with zero dependencies. Comes with skills for your coding agent: `npx skills add jodave911/keralavatar`
+- **[Glance](https://github.com/jodave911/glance)**: a calm web UI for a Samba NAS, with resumable uploads, audit logs and an encrypted credential vault.
+- **[Deepfake detection with Mish](https://github.com/jodave911/deepfake-mish)**: ResNet50 on 70K images, 4% more accurate than with ReLU. Best Paper, NCAISF'25. 🏆
+- **[Drowsiness face extractor](https://github.com/jodave911/Drowsiness-Detection-Face-Extractor)**: turns video into labelled "is this driver asleep" data. The cat above was not consulted.
+- **[macOS on a ThinkPad T480](https://github.com/jodave911/t480-macos)**: neither company asked for this.
+
+**At Acsia:** a secure multi-agent platform with hybrid RAG and role-based tool access, a hiring copilot with a live code sandbox, and anomaly detection for the Coraza web firewall.
+
+**In other people's repos:** [my pull requests](https://github.com/search?q=author%3Ajodave911+is%3Apr+-user%3Ajodave911&type=pullrequests), mostly guardrails and tests for AI agents. Yes, real tests.
 
 <details>
-<summary><b>Field log</b>: where I've been</summary>
+<summary><b>The serious bit</b>: tools, jobs, certificates</summary>
 <br>
 
-- **AI Engineer**, Acsia Technologies · *Mar 2026 – now*
-- **AI Intern**, Acsia Technologies · *Jul 2025 – Feb 2026*: driver-drowsiness dataset, YOLO / RT-DETR evaluation
-- **Web Developer**, Freelance · *Oct 2024 – Jun 2025*: React, Tailwind, GSAP, Framer Motion, Figma portfolios
-- **B.Tech, AI & ML**, Sree Buddha College of Engineering · *2019 – 2025*
-- **Certificates:** Ubuntu Linux Professional (Canonical) · Google Cloud Computing Foundations (NPTEL, IIT Kharagpur) · Python for Data Science (NPTEL, IIT Madras)
+**Agents:** LangGraph, LangChain, hybrid RAG, pgvector, FAISS, MCP<br>
+**Full stack:** Python, FastAPI, TypeScript, Next.js, React, Tailwind<br>
+**Vision and systems:** PyTorch, OpenCV, YOLO, Docker, Kubernetes (KIND), PostgreSQL, Linux
+
+- **AI Engineer**, Acsia Technologies, Mar 2026 to now
+- **AI Intern**, Acsia Technologies, Jul 2025 to Feb 2026
+- **Web Developer**, freelance, Oct 2024 to Jun 2025
+- **B.Tech, AI and ML**, Sree Buddha College of Engineering, 2019 to 2025
+- **Certificates:** Ubuntu Linux Professional (Canonical), Google Cloud Computing Foundations (NPTEL, IIT Kharagpur), Python for Data Science (NPTEL, IIT Madras)
+
+Off the clock: cinematography, graphic design, acoustic guitar, cycling.
 
 </details>
 
-**Off the clock:** cinematography and graphic design, acoustic guitar, cycling, coaxing old ThinkPads into Linux servers, and volunteering on content at WICC.
+<picture><source media="(prefers-reduced-motion: reduce)" srcset="./assets/race.png"><img src="./assets/race.gif" width="100%" alt="Two snake boats on the backwaters. The one marked deadline stays just ahead of the one marked me."></picture>
 
-### Say Hello
-
-<p align="center">
-  <a href="https://www.linkedin.com/in/joshua-david-zoe/">LinkedIn</a> &nbsp;&middot;&nbsp;
-  <a href="mailto:joshuadavidzoe.work@gmail.com">Email</a> &nbsp;&middot;&nbsp;
-  <a href="https://www.instagram.com/_jo_dave_/">Instagram</a>
-</p>
-
-<p align="center">
-  <img src="./assets/footer-lamp.svg" alt="Shipped from a quiet desk in Kerala. — github.com/jodave911" width="100%" />
-</p>
+<p align="center"><sub>Follow along to find out if the cat ever moves. The GIFs are drawn by <a href="./studio">code in this repo</a>.</sub></p>
